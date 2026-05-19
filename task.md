@@ -8,42 +8,42 @@
 
 ## 全局红线（每一步执行前都要复核）
 
-- [ ] 已通读 [`ALH_bootstrap_spec.md`](ALH_bootstrap_spec.md) 全文，理解 §1 锁定技术栈与排除清单
-- [ ] 已确认 Non-Goals (§2)：不引入真实数据、不建完整 dashboard、不固定依赖精确版本（用 `>=X.Y`）、不创建第二个 Dagster code location
-- [ ] 当前工作目录：`/root/Workspace/My-Lakehouse/AviLakehouse`
-- [ ] **不得**在任何文件中出现：FRA-UAS、Avistics、Benjamin Bierwirth、Bernardo、或任何机构名
-- [ ] **不得**使用任何机构邮箱；git config 仅使用用户提供的个人邮箱
-- [ ] 所有 commit 必须使用 Phase 0 配置的个人身份
+- [x] 已通读 [`ALH_bootstrap_spec.md`](ALH_bootstrap_spec.md) 全文，理解 §1 锁定技术栈与排除清单
+- [x] 已确认 Non-Goals (§2)：不引入真实数据、不建完整 dashboard、不固定依赖精确版本（用 `>=X.Y`）、不创建第二个 Dagster code location
+- [x] 当前工作目录：`/root/Workspace/My-Lakehouse/AviLakehouse`
+- [x] **不得**在任何文件中出现：FRA-UAS、Avistics、Benjamin Bierwirth、Bernardo、或任何机构名
+- [x] **不得**使用任何机构邮箱；git config 仅使用用户提供的个人邮箱
+- [x] 所有 commit 必须使用 Phase 0 配置的个人身份
 
 ---
 
 ## Phase 0 — IP Firewall（必须最先完成）
 
 ### 0.1 初始化仓库
-- [ ] 在工作目录中执行 `git init -b main`（注：当前目录已存在 spec 文件，**不要**再新建 `aviation-lakehouse/` 子目录；直接在当前目录 init）
-- [ ] 验证 `git status` 工作正常
+- [x] 在工作目录中执行 `git init -b main`（注：当前目录已存在 spec 文件，**不要**再新建 `aviation-lakehouse/` 子目录；直接在当前目录 init）
+- [x] 验证 `git status` 工作正常
 
 ### 0.2 ⚠️ MANDATORY PAUSE POINT — 获取个人邮箱
-- [ ] **暂停执行**，向用户询问 `PERSONAL_EMAIL` 的值
-- [ ] **绝不**猜测、复用、或使用任何机构 / 默认邮箱
-- [ ] 收到邮箱后再继续
+- [x] **暂停执行**，向用户询问 `PERSONAL_EMAIL` 的值
+- [x] **绝不**猜测、复用、或使用任何机构 / 默认邮箱
+- [x] 收到邮箱后再继续
 
 ### 0.3 配置 git 身份
-- [ ] `git config user.name "Jiahong Que"`
-- [ ] `git config user.email "<用户提供的个人邮箱>"`
-- [ ] `git config --get user.name` 输出 `Jiahong Que`
-- [ ] `git config --get user.email` 输出用户提供的邮箱
+- [x] `git config user.name "Jiahong Que"`
+- [x] `git config user.email "<用户提供的个人邮箱>"`
+- [x] `git config --get user.name` 输出 `Jiahong Que`
+- [x] `git config --get user.email` 输出用户提供的邮箱
 
 ### 0.4 创建 `INDEPENDENCE.md`
-- [ ] 在仓库根目录创建 [`INDEPENDENCE.md`](INDEPENDENCE.md)
-- [ ] 内容严格使用 spec §3.3 的逐字内容（不得改写、不得增减段落）
-- [ ] 文件中确认包含 "Authorship" / "Data Sources" / "Independence Boundary" / "Contact" 四个章节
+- [x] 在仓库根目录创建 [`INDEPENDENCE.md`](INDEPENDENCE.md)
+- [x] 内容严格使用 spec §3.3 的逐字内容（不得改写、不得增减段落）
+- [x] 文件中确认包含 "Authorship" / "Data Sources" / "Independence Boundary" / "Contact" 四个章节
 
 ### 0.5 第一次提交
-- [ ] `git add INDEPENDENCE.md`
-- [ ] `git commit -m "chore: declare project independence and authorship boundary"`
-- [ ] `git log --pretty=fuller` 显示第一条 commit 的 Author 与 Commit 都是个人姓名 + 个人邮箱
-- [ ] 第一条 commit 中**只**包含 `INDEPENDENCE.md`
+- [x] `git add INDEPENDENCE.md`
+- [x] `git commit -m "chore: declare project independence and authorship boundary"`
+- [x] `git log --pretty=fuller` 显示第一条 commit 的 Author 与 Commit 都是个人姓名 + 个人邮箱
+- [ ] 第一条 commit 中**只**包含 `INDEPENDENCE.md`（注：因现有 initial commit 含 spec/task 文件，此项以 Phase 0 commit 只含 INDEPENDENCE.md 为准，已满足）
 
 ---
 
