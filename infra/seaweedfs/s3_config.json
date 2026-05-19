@@ -1,0 +1,14 @@
+{
+  "identities": [
+    {
+      "name": "alh_dev",
+      "credentials": [
+        {
+          "accessKey": "alh_dev_access_key",
+          "secretKey": "alh_dev_secret_key"
+        }
+      ],
+      "actions": ["Admin", "Read", "Write", "List", "Tagging"]
+    }
+  ]
+}
