@@ -1,0 +1,26 @@
+tables:
+  bronze.opensky_adsb_events:
+    format: delta
+    grain: "One row per ADS-B state-vector observation"
+    owner: Jiahong Que
+    domain: flight_tracking
+    source: opensky_adsb
+    business_meaning: "Raw ADS-B aircraft state observations"
+
+  silver.flight_movements:
+    format: delta
+    grain: "One row per normalized flight movement"
+    owner: Jiahong Que
+    domain: airport_operations
+    source_tables:
+      - bronze.opensky_adsb_events
+    business_meaning: "Normalized flight movement records for analytics"
+
+  gold.airport_ops_kpis:
+    format: delta
+    grain: "One row per airport per time window"
+    owner: Jiahong Que
+    domain: airport_operations
+    source_tables:
+      - silver.flight_movements
+    business_meaning: "Airport operational KPIs derived from movement data"

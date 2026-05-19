@@ -1,0 +1,7 @@
+glossary:
+  ADS-B: "Automatic Dependent Surveillance–Broadcast; aircraft position broadcast standard"
+  ICAO24: "24-bit ICAO aircraft address, unique per airframe"
+  Callsign: "Operational identifier broadcast by an aircraft for a given flight"
+  Bronze: "Raw ingested data with minimal transformation"
+  Silver: "Normalized, validated data ready for analytical consumption"
+  Gold: "Business-level aggregates and KPIs for reporting and ML"

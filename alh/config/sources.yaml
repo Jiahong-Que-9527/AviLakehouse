@@ -1,0 +1,15 @@
+# ALH data source registry
+# All sources must be public. Institutional or restricted data is not permitted.
+
+sources:
+  opensky_adsb:
+    type: api
+    domain: flight_tracking
+    landing_table: bronze.opensky_adsb_events
+    refresh: manual
+    status: candidate
+    ip_provenance: "Public via OpenSky Network terms of use"
+    business_relevance: high
+    interview_narrative: "Foundational ADS-B dataset for European airspace analysis"
+    cost_to_maintain: low
+    notes: "Placeholder entry; ingestion logic deferred until flagship question is decided"
